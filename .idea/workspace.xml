@@ -4,22 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="300a7107-094a-4408-a13d-ceadd67b79d6" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/ege.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/files/16333" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/files/2416" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_1/breaks_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_1/linear_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_1/replace_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_1/window_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_2/breaks_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_2/linear_types.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_2/replace_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_2/winow_type.py" afterDir="false" />
+    <list default="true" id="300a7107-094a-4408-a13d-ceadd67b79d6" name="Changes" comment="12">
+      <change afterPath="$PROJECT_DIR$/24/files/2405" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/24/files/2429" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/breaks_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/breaks_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/linear_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/linear_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/replace_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/replace_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/window_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/window_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_2/breaks_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/breaks_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_2/linear_types.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/linear_types.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_2/replace_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/replace_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_2/winow_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/winow_type.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -36,9 +32,21 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 5
-}]]></component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Arseny-Myakin&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Arseny-Myakin/ege.git&quot;,
+    &quot;accountId&quot;: &quot;813d4c2d-c67c-4d33-b80f-c15492a33490&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
   <component name="ProjectId" id="3EwqElQuV0GedOfXXxesREQEQwY" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -48,12 +56,15 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.breaks_type.executor": "Run",
+    "Python.linear_type.executor": "Run",
     "Python.linear_types.executor": "Run",
     "Python.replace_type.executor": "Run",
+    "Python.window_type.executor": "Run",
     "Python.winow_type.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "master"
+    "git-widget-placeholder": "main"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -76,6 +87,19 @@
       <option name="presentableId" value="Default" />
       <updated>1781099869666</updated>
     </task>
+    <task id="LOCAL-00001" summary="12">
+      <option name="closed" value="true" />
+      <created>1781106723280</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1781106723280</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="12" />
+    <option name="LAST_COMMIT_MESSAGE" value="12" />
   </component>
 </project>

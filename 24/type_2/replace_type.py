@@ -9,3 +9,14 @@
 # max_len = len(max(data, key=len))
 # print(max_len)
 
+#задание 2405
+####не правильно
+# with open("../files/2405") as f:
+#     data = f.readline()
+# # data = "KKLMNNNNLLLKLMNKLMNKLMNNMM"
+#
+# data = data.replace("KLMN","*")
+#
+# data = data.translate(str.maketrans("KLMN","    "))
+# data = data.split()
+# print(len(max(data, key=len)))
