@@ -48,3 +48,19 @@
 #             lenght = j - i + 1
 #             max_len = max(max_len, lenght)
 # print(max_len)
+
+
+data = "CBAABABCBAAABCBBAB"
+pairs = ["AB", "CB"]
+i = 0
+cnt = 0
+max_len = 0
+while i < len(data)-1:
+    if data[i] + data[i+1] in pairs:
+        cnt += 1
+        i += 2
+        max_len = max(max_len, cnt)
+    else:
+        i += 1
+        cnt = 0
+print(max_len)
