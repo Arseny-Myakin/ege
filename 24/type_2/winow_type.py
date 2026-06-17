@@ -41,7 +41,7 @@
 # первой и последней. В ответе запишите число — количество символов в найденной
 # последовательности.
 #одинаковые буквы с первой и последней цифрой четной
-data = "2AAAA416BB87"
+# data = "2AAAA416BB87"
 
 
 #2AA4
@@ -60,4 +60,24 @@ data = "2AAAA416BB87"
 #             lenght =  j - i + 1
 #             max_len = max(max_len,lenght)
 #         i = j
+# print(max_len)
+
+
+
+# data = "NPOPNOPNOPNOPNOPNONNOPPNOP"
+# max_len = 0
+# cnt = 1
+# q="NPO"
+# w="PNO"
+# right = 0
+# left = 0
+# while right<len(data)-1:
+#     if data[right]+data[right+1]+data[right+2]==q or data[right]+data[right+1]+data[right+2]==w:
+#         right+=3
+#         left = right
+#         cnt += 1
+#     else:
+#         right += 1
+#         left = right
+# max_len = max(max_len,cnt) // 2 + 1
 # print(max_len)

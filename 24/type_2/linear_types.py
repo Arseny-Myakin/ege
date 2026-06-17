@@ -34,6 +34,8 @@
 #         cnt = 1
 # print(max_len)
 
+
+
 # data = "2AAAAAA416BB87"
 #
 # max_len = 0
@@ -48,3 +50,22 @@
 #             lenght = j - i + 1
 #             max_len = max(max_len, lenght)
 # print(max_len)
+
+
+# data = "NPOPNOPNONPONNOPPNOP"
+# max_len = 0
+# cnt = 1
+# q="NPO"
+# w="PNO"
+# i = 0
+# while i<len(data)-1:
+#     if data[i]+data[i+1]+data[i+2]==q or data[i]+data[i+1]+data[i+2]==w:
+#         i += 3
+#         cnt += 1
+#         max_len = max(max_len,cnt)
+#     else:
+#         i += 1
+#         cnt += 0
+# print(max_len)
+
+data = "3STFDQT3431BW255671"

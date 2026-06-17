@@ -5,16 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="300a7107-094a-4408-a13d-ceadd67b79d6" name="Changes" comment="12">
-      <change afterPath="$PROJECT_DIR$/24/files/2405" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/files/2429" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ege.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ege.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/24/type_1/breaks_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/breaks_type.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/24/type_1/linear_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/linear_type.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/24/type_1/replace_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/replace_type.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/24/type_1/window_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/window_type.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/24/type_2/breaks_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/breaks_type.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/24/type_2/linear_types.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/linear_types.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/24/type_2/replace_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/replace_type.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/24/type_2/winow_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/winow_type.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -38,12 +33,12 @@
     &quot;assignee&quot;: &quot;Arseny-Myakin&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/Arseny-Myakin/ege.git&quot;,
-    &quot;accountId&quot;: &quot;813d4c2d-c67c-4d33-b80f-c15492a33490&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Arseny-Myakin/ege.git",
+    "accountId": "c9fa385f-fc3f-4adc-bace-0ee728354a7b"
   }
-}</component>
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 5
 }</component>
@@ -64,7 +59,8 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main"
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -72,10 +68,36 @@
       <recent name="C:\Users\Arseny\PycharmProjects\ege\24\type_1" />
     </key>
   </component>
+  <component name="RunManager">
+    <configuration name="linear_types" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="ege" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="SDK_NAME" value="Python 3.14 (PyCharmMiscProject)" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/24/type_2" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/24/type_2/linear_types.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-7e47963ff851-f0eec537fc84-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.23892.515" />
+        <option value="bundled-python-sdk-0978a7220b69-9867c7d4c0a4-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.28294.336" />
       </set>
     </attachedChunks>
   </component>

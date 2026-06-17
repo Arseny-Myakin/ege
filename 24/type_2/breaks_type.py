@@ -40,26 +40,42 @@
 #     max_len = max(max_len, distance)
 # print(max_len)
 
-data = "2AAAAAA416BB87"
+# data = "2AAAAAA416BB87"
+#
+# max_len = 0
+# current = 0
+# breaks = [0]
+# evens = "02468"
+# i = 0
+# while i < len(data):
+#     if data[i] in evens and data[i+1].isalpha():
+#         j = i + 1
+#         breaks.append(j)
+#         while j < len(data) and data[j] == data[i+1]:
+#             j += 1
+#         if data[j] in evens:
+#             breaks.append(j)
+#         i=j
+#     else:
+#         i+=1
+# breaks.append(len(data)-1)
+# for i in range(1, len(breaks)):
+#     distance = breaks[i] - breaks[i - 1]
+#     max_len = max(max_len, distance)
+# print(max_len)
 
-max_len = 0
-current = 0
-breaks = [0]
-evens = "02468"
-i = 0
-while i < len(data):
-    if data[i] in evens and data[i+1].isalpha():
-        j = i + 1
-        breaks.append(j)
-        while j < len(data) and data[j] == data[i+1]:
-            j += 1
-        if data[j] in evens:
-            breaks.append(j)
-        i=j
-    else:
-        i+=1
-breaks.append(len(data)-1)
-for i in range(1, len(breaks)):
-    distance = breaks[i] - breaks[i - 1]
-    max_len = max(max_len, distance)
-print(max_len)
+# data = "NPOPNOPNONPONNOPPNOP"
+# max_len = 0
+# cnt = 1
+# q="NPO"
+# w="PNO"
+# i = 0
+# breaks =[0]
+# while i<len(data)-1:
+#     if data[i]+data[i+1]+data[i+2]!=q or data[i]+data[i+1]+data[i+2]!=w:
+#         breaks.append(i)
+#     for i in range(1, len(breaks)):
+#         distance = breaks[i]-breaks[i-1]
+#         max_len = max(max_len, distance)
+# print(max_len)
+
