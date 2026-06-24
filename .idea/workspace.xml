@@ -5,11 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="300a7107-094a-4408-a13d-ceadd67b79d6" name="Changes" comment="12">
-      <change afterPath="$PROJECT_DIR$/24/type_3/breaks_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_3/linear_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_3/replace_type.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/24/type_3/window_tipe.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/24/files/2405" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/24/files/2429" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/breaks_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/breaks_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/linear_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/linear_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/replace_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/replace_type.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/24/type_1/window_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_1/window_type.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/24/type_2/breaks_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/breaks_type.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/24/type_2/linear_types.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/linear_types.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/24/type_2/replace_type.py" beforeDir="false" afterPath="$PROJECT_DIR$/24/type_2/replace_type.py" afterDir="false" />
@@ -50,21 +52,21 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.breaks_type.executor&quot;: &quot;Run&quot;,
-    &quot;Python.linear_type.executor&quot;: &quot;Run&quot;,
-    &quot;Python.linear_types.executor&quot;: &quot;Run&quot;,
-    &quot;Python.replace_type.executor&quot;: &quot;Run&quot;,
-    &quot;Python.window_type.executor&quot;: &quot;Run&quot;,
-    &quot;Python.winow_type.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.breaks_type.executor": "Run",
+    "Python.linear_type.executor": "Run",
+    "Python.linear_types.executor": "Run",
+    "Python.replace_type.executor": "Run",
+    "Python.window_type.executor": "Run",
+    "Python.winow_type.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\Arseny\PycharmProjects\ege\24\type_1" />
@@ -93,15 +95,7 @@
       <option name="project" value="LOCAL" />
       <updated>1781106723280</updated>
     </task>
-    <task id="LOCAL-00002" summary="12">
-      <option name="closed" value="true" />
-      <created>1781366371011</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1781366371011</updated>
-    </task>
-    <option name="localTasksCounter" value="3" />
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">

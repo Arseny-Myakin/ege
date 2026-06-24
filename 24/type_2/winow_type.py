@@ -61,24 +61,3 @@ data = "2AAAA416BB87"
 #             max_len = max(max_len,lenght)
 #         i = j
 # print(max_len)
-
-data = "CBAABABCBAAABCBBAB"
-
-max_len = 0
-left = right = 0
-pairs = ["AB", "CB"]
-while right < len(data) - 1:
-    if data[right] + data[right + 1] in pairs:
-        right += 2
-        lenght = (right - left) //2
-        max_len = max(max_len, lenght)
-
-        print(right)
-    else:
-        right += 1
-        left = right
-
-print(max_len)
-
-
-

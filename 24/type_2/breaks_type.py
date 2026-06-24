@@ -44,41 +44,22 @@
 #
 # max_len = 0
 # current = 0
-# breaks = []
+# breaks = [0]
 # evens = "02468"
 # i = 0
 # while i < len(data):
 #     if data[i] in evens and data[i+1].isalpha():
 #         j = i + 1
-#
+#         breaks.append(j)
 #         while j < len(data) and data[j] == data[i+1]:
 #             j += 1
 #         if data[j] in evens:
-#             breaks.append((i, j))
+#             breaks.append(j)
 #         i=j
 #     else:
 #         i+=1
-# print(breaks)
-#
-# for left,right in breaks:
-#     distance = right - left + 1
+# breaks.append(len(data)-1)
+# for i in range(1, len(breaks)):
+#     distance = breaks[i] - breaks[i - 1]
 #     max_len = max(max_len, distance)
 # print(max_len)
-
-data = "CBAABABCBAAABCBBAB"
-breaks = [0]
-i = 0
-pairs = ["AB", "CB"]
-while i < len(data)-1:
-    if data[i] + data[i+1] in pairs:
-        i += 2
-    else:
-        breaks.append(i)
-        i += 1
-breaks.append(len(data) - 1)
-
-max_len = 0
-for i in range(1, len(breaks)):
-    distance = breaks[i] - breaks[i - 1] - 1
-    max_len = max(max_len, distance)
-print(max_len // 2)
